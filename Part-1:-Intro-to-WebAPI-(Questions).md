@@ -1,0 +1,2 @@
+**1. What's different in the routing between this application and the previous application?**
+RouteConfig.cs is present but there is another file called WebApiConfig.cs. It defines a default `config.Routes.MapHttpRoute` with the name "DefaultApi" and the `routeTemplate` (instead of `url`) is "api/{controller}/{id}"
