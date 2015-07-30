@@ -4,7 +4,7 @@
 
 **2. What method do you use to add initial data?**
 
-`protected override void Seed(Lab8_WebAPI.Models.Lab8_WebAPIContext context)`
+`protected override void Seed(Lab8_WebAPI.Models.Lab8_WebAPIContext context)` and within that, the `context.Authors.AddOrUpdate` for Authors, and `context.Books.AddOrUpdate` for Books.
 
 **3. How do you make sure you don’t add the data twice?**
 
