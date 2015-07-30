@@ -8,4 +8,4 @@
 
 **3. How do you make sure you don’t add the data twice?**
 
-For each new initialization, set the ID to a literal number. So the first book has `ID = 1`, the second has `ID = 2`, and so on.
+For each new initialization, set the ID to a literal integer. So the first book has `ID = 1`, the second has `ID = 2`, and so on.
