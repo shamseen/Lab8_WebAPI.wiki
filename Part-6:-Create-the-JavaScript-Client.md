@@ -1,6 +1,6 @@
 **1. What does the Install-Package do?**
 
-Makes NuGet find the package that was named from the package source and will install any additional packages that the first one may depend on. It copies the files and adds the references in the solution. This can be seen in the Refrences folder in the Solution Explorer.
+Makes NuGet find the package that was named from the package source and will install any additional packages that the first one may depend on. It copies the files and adds the references in the solution. This can be seen in the Refrences folder in the Solution Explorer. The UI way of doing it is going to the NuGet Package Manage, finding KnockoutJS, and clicking Install.
 
 **2. What is Knockout.js?**
 
