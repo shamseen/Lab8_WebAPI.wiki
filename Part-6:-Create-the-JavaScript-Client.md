@@ -4,6 +4,6 @@ Makes NuGet find the package that was named from the package source and will ins
 
 **2. What is Knockout.js?**
 
-A library of code for JavaScript. It enables dynamic updating of different parts of a webpage. A functional example would be a Facebook user's home page. The newsfeed updates at different times than the trending sidebar. Both of these update differently than the navigation bar icons such as notifications/friend requests/messages.
+A library of code for JavaScript. It allows for a simple two-way data binding mechanism between HTML elements and the model data that they're exposing. Instead of you having to write extra code to track change requests and change the underlying data and HTML yourself, KO automatically tracks dependencies between the HTML and underlying data. If the model data changes, the HTML will automatically change, and vice versa (two-way data binding). Example: when someone deletes an item from their shopping cart, you have to delete that model data, change the HTML element, and update the price on your own. KO will change that stuff more easily.
 
 **3. What is a view model?**
